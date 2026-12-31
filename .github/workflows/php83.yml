@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     container: php:8.3-cli
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Install BCMath
         run: docker-php-ext-install bcmath
       - name: PHP syntax
